@@ -1,4 +1,4 @@
-Welcome to the DecentLabs.github.io wiki!
+# Welcome to the DECENT wiki!
 
 ### Project proposals
 
