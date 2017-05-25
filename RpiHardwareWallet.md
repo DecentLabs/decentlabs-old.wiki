@@ -18,6 +18,16 @@ The software could be released as an open source project – users being able t
 - Build user interface for creating/managing the wallets
 - Develop user interfaces or provide lower level APIs for existing wallet software
 
+## Skills needed
+
+- Linux
+- Branding
+- Software engineering - Node.js/Golang etc
+- General cryptocurrency expertise
+- UX design
+- Marketing?
+- ...
+
 ## References
 
 - [Pi Zero+USB gadget mode](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/overview)
