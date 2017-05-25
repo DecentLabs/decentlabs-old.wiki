@@ -1,3 +1,5 @@
+![DECENT](http://www.decent.org/images/logo-voronoi_120x33.png)
+
 # Welcome to the DECENT wiki!
 
 ### Project proposals
