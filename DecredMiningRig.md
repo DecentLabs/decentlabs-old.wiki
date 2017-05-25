@@ -1,0 +1,20 @@
+## PoW Miner rig on the Decred network
+
+### Rationale
+
+Decred is a new cryptocurrency with relatively low hash power in its network.  It uses the [Blake algo](https://docs.decred.org/research/blake-256-hash-function/) for hashing so there are no ASIC miners out there yet and there's a decent ROI to be generated using GPU miners (for the foreseeable future).  Setting up a mining rig is also a useful experience to learn about how the network operates.
+
+### How
+
+- Research hardware requirements
+- Buy x64 hardware + high end GPU card
+- Set up [gominer](https://github.com/decred/gominer)
+- Configure monitoring + any tools required for continuous operation
+- Install machine on a well connected network, with preferably free electricity
+
+### References
+
+- [PoW mining documentation](https://docs.decred.org/mining/proof-of-work/)
+- [PoW mining tips](https://forum.decred.org/threads/mining-tips.477/)
+- [Setting up a miner on testnet](https://forum.decred.org/threads/decred-setup-on-windows-x64-and-mining-on-testnet.394/)
+- [Experimental FPGA setup](https://forum.decred.org/threads/fpga-bitstreams.827/#technical-discussion.36)
