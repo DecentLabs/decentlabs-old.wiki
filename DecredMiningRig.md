@@ -2,7 +2,7 @@
 
 ### Rationale
 
-Decred is a new cryptocurrency with relatively low hash power in its network.  It uses the [Blake algo](https://docs.decred.org/research/blake-256-hash-function/) for hashing so there are no ASIC miners out there yet and there's a decent ROI to be generated using GPU miners (for the foreseeable future).  Setting up a mining rig is also a useful experience to learn about how the network operates.
+[Decred](https://www.decred.org/) is a new cryptocurrency with relatively low hash power in its network.  It uses the [Blake algo](https://docs.decred.org/research/blake-256-hash-function/) for hashing so there are no ASIC miners out there yet; therefore there's a decent ROI to be generated using GPU miners (for the foreseeable future).  Setting up a mining rig is also a useful experience to learn about how the network operates.
 
 ### How
 
