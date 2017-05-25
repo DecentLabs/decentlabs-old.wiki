@@ -3,7 +3,7 @@ Welcome to the DecentLabs.github.io wiki!
 ### Project proposals
 
 - [Decred mining rig](DecredMiningRig)
-- Cryptocurrency payment terminal
+- [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
 - Vanity address generator
 - Raspberry Pi hw altcoin wallet
 - Blockchain Inc (Incorporation on the blockchain)
