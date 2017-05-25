@@ -16,6 +16,7 @@ Develop (or assemble using existing components) a turn key product offering that
 - Brainstorm the results, establish key features/product blueprint
 - Engage with potential partners
 - Develop/integrate technology
+- Roll out/iterate
 - ...
 
 ### Skills
