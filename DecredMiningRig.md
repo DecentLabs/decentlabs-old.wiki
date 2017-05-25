@@ -12,6 +12,11 @@
 - Configure monitoring + any tools required for continuous operation
 - Install machine on a well connected network, with preferably free electricity
 
+### Skills needed
+
+- x64 hardware
+- Linux
+
 ### References
 
 - [PoW mining documentation](https://docs.decred.org/mining/proof-of-work/)
