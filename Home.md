@@ -4,8 +4,8 @@ Welcome to the DecentLabs.github.io wiki!
 
 - [Decred mining rig](DecredMiningRig)
 - [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
-- Vanity address generator
 - [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
+- Vanity address generator
 - Blockchain Inc (Incorporation on the blockchain)
 - The cryptocurrency wallet my dad would use
 - Decred stakepool service
