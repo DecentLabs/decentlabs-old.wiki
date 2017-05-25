@@ -8,7 +8,7 @@ While the hardware wallet vendors now support major cryptocurrencies such as BTC
 
 Development of a self-contained, low cost device that can securely store wallets for arbitrary altcoins without ever disclosing private keys, provide a user interface to sign outgoing transactions as well as getting the public keys of the wallets.
 
-The software could be released as an open source project – users being able to download the image ("Bring your own device") and potentially also sell the product (Pi Zeros with a nicely designed case with preinstalled software).
+The software could be released as an open source project – users being able to download the image ("Bring your own device") and potentially also sell the product (Pi Zeros with a nicely designed case and preinstalled software).
 
 ## Implementation idea
 
