@@ -7,7 +7,6 @@
 - [Decred mining rig](DecredMiningRig)
 - [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
 - [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
-- Vanity address generator
 - Blockchain Inc (Incorporation on the blockchain)
 - The cryptocurrency wallet my dad would use
 - Decred stakepool service
