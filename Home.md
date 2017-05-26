@@ -7,7 +7,7 @@
 - [Decred mining rig](DecredMiningRig)
 - [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
 - [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
-- Blockchain Inc (Incorporation on the blockchain)
+- [Blockchain Inc (Incorporation on the blockchain)](BlockchainIncorporation)
 - The cryptocurrency wallet my dad would use
 - Decred stakepool service
 - Bitcoin wallet user testing
