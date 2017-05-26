@@ -4,7 +4,7 @@
 
 Commerce is an important aspect of the cryptocurrency (CC) ecosystem yet it is lagging behind in most parts of the world.  Going forward, as the ecosystem grows, businesses will embrace these new payment methods and there will be demand for turn key point of sale solutions.  This presents an opportunity for developing such product(s), gain know-how and establish a brand in the market.
 
-Budapest, in particular, has very few [businesses accepting BTC](https://coinmap.org/#/map/47.48158350/19.13001575/11) (or any other CC), it would be great to improve this so that the crypto folks can buy beer for coins.
+Budapest, in particular, has very few [businesses accepting BTC](https://coinmap.org/#/map/47.48158350/19.13001575/11) (or any other CC), it would be great to improve this and to help building out CC based commerce (first use case could be to enable crypto folks to buy beer for coins).
 
 ### Desired outcome
 
