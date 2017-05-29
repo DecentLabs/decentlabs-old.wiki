@@ -21,6 +21,7 @@ Develop (or assemble using existing components) a turn key product offering that
 
 ### Skills
 
+- Crypt – Bitcoin/Lightning Network/payment channels
 - Marketing/biz dev
 - Mobile app development
 - UX design
