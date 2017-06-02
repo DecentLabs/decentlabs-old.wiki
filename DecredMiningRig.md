@@ -7,7 +7,7 @@
 ### How
 
 - Research hardware requirements
-- Buy x64 hardware + high end GPU card
+- Buy x64 hardware + high end GPU card (AMD Radeon RX 480/580)
 - Set up [gominer](https://github.com/decred/gominer)
 - Configure monitoring + any tools required for continuous operation
 - Install machine on a well connected network, with preferably free electricity
@@ -25,3 +25,4 @@
 - [Experimental FPGA setup](https://forum.decred.org/threads/fpga-bitstreams.827/#technical-discussion.36)
 - [Other FPGA thread](https://forum.decred.org/threads/bitstream-for-ztex-1-15y.1342/)
 - [USB FPGA board](https://www.ztex.de/usb-fpga-1/usb-fpga-1.15y.e.html)
+- [AMD Radeon 480/580 video card](http://toptwo.bid/product/?id=7835)
