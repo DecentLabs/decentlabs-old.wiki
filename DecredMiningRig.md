@@ -14,6 +14,7 @@
 
 ### Skills needed
 
+- Mad shopping skillz to buy a decent GPU these days :)
 - x64 hardware
 - Linux
 
