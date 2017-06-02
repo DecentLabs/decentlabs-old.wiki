@@ -7,7 +7,7 @@
 ### How
 
 - Research hardware requirements
-- Buy x64 hardware + high end GPU card (AMD Radeon RX 480/580)
+- Buy x64 hardware + high end GPU card (>32 Compute Units)
 - Set up [gominer](https://github.com/decred/gominer)
 - Configure monitoring + any tools required for continuous operation
 - Install machine on a well connected network, with preferably free electricity
