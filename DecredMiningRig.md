@@ -23,4 +23,5 @@
 - [PoW mining tips](https://forum.decred.org/threads/mining-tips.477/)
 - [Setting up a miner on testnet](https://forum.decred.org/threads/decred-setup-on-windows-x64-and-mining-on-testnet.394/)
 - [Experimental FPGA setup](https://forum.decred.org/threads/fpga-bitstreams.827/#technical-discussion.36)
-' https://forum.decred.org/threads/bitstream-for-ztex-1-15y.1342/
+- [Other FPGA thread](https://forum.decred.org/threads/bitstream-for-ztex-1-15y.1342/)
+- [USB FPGA board](https://www.ztex.de/usb-fpga-1/usb-fpga-1.15y.e.html)
