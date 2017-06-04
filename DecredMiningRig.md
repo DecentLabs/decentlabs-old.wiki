@@ -28,6 +28,7 @@
 - [Other FPGA thread](https://forum.decred.org/threads/bitstream-for-ztex-1-15y.1342/)
 - [USB FPGA board](https://www.ztex.de/usb-fpga-1/usb-fpga-1.15y.e.html)
 - [AMD Radeon 480/580 video card](http://toptwo.bid/product/?id=7835)
+- [Gigawatt co-location option](https://giga-watt.com/)
 
 ### Hardware
 
