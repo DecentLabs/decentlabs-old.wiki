@@ -20,6 +20,7 @@
 
 ### References
 
+- [Whattomine](http://whattomine.com/)
 - [PoW mining documentation](https://docs.decred.org/mining/proof-of-work/)
 - [PoW mining tips](https://forum.decred.org/threads/mining-tips.477/)
 - [Setting up a miner on testnet](https://forum.decred.org/threads/decred-setup-on-windows-x64-and-mining-on-testnet.394/)
@@ -27,3 +28,12 @@
 - [Other FPGA thread](https://forum.decred.org/threads/bitstream-for-ztex-1-15y.1342/)
 - [USB FPGA board](https://www.ztex.de/usb-fpga-1/usb-fpga-1.15y.e.html)
 - [AMD Radeon 480/580 video card](http://toptwo.bid/product/?id=7835)
+
+### Hardware
+
+- cheap refurb HDD, 4gb ram, rx470 or rx480 x4 (if you can find them, else rx570), 
+- 1000w gold rated PSU (this should be the one item you don't try to find bargain basement). 
+- Any mobo with 4 PCIE slots (regardless of 16x, 1x, etc), TA970 and Z97. 
+- 4 pcie powered risers. 
+- Any CPU that matches chipset for your mobo, stock cooling fan is fine. 
+- Cost is about $1200 USD, uses roughly 15kWh of electricity per day, can dual mine ETH and DCR.
