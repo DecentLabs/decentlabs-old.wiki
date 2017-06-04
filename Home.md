@@ -14,5 +14,6 @@
 - Escrow (eg. domain sales) service via blockchain
 - Any simple game with snowball effect
 - Numbergame
-
+- Cryptocurrency which can function as medium of exchange without a third party
+- Microservice which can resolve challenges with secrets which we are facing with [NumberGame](https://github.com/szerintedmi/numbergame)
 
