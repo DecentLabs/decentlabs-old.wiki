@@ -7,7 +7,7 @@
 ### How
 
 - Research hardware requirements
-- Buy x64 hardware + high end GPU card (>32 Compute Units)
+- Buy x64 hardware + high end GPU card
 - Set up [gominer](https://github.com/decred/gominer)
 - Configure monitoring + any tools required for continuous operation
 - Install machine on a well connected network, with preferably free electricity
@@ -32,7 +32,7 @@
 
 ### Hardware
 
-- cheap refurb HDD, 4gb ram, rx470 or rx480 x4 (if you can find them, else rx570), 
+- cheap refurb HDD, 4gb ram, rx470 or rx480 x4 (if you can find them, else rx570, >32 Compute Units), 
 - 1000w gold rated PSU (this should be the one item you don't try to find bargain basement). 
 - Any mobo with 4 PCIE slots (regardless of 16x, 1x, etc), TA970 and Z97. 
 - 4 pcie powered risers. 
