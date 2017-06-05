@@ -20,7 +20,7 @@
 
 ### References
 
-- [Whattomine](http://whattomine.com/)
+- [Whattomine - data source on CC mining](http://whattomine.com/)
 - [PoW mining documentation](https://docs.decred.org/mining/proof-of-work/)
 - [PoW mining tips](https://forum.decred.org/threads/mining-tips.477/)
 - [Setting up a miner on testnet](https://forum.decred.org/threads/decred-setup-on-windows-x64-and-mining-on-testnet.394/)
