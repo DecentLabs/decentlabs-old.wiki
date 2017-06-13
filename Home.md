@@ -57,3 +57,8 @@ TBD: we should aim to have a high-level idea in advance about which projects are
 - [Lupi](hackathon-lupi) aka Numbers Game aka the Million Ether Game aka Singulator
 - Cryptocurrency which can function decentralised way as medium of exchange  a third party
 - Decentralised seal/unseal service
+- Viktor: Decentralized secret splitting
+- Viktor: Design generative logo for DECENT
+- Viktor: OfflineNet stand-alone hotspot server
+- Viktor: Issue a DECENT token on Ethereum
+- Viktor: Simple Ethereum external agent dev tool (like AWS Lambda)
