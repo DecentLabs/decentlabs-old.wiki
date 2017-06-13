@@ -5,8 +5,7 @@
 ## Hackathon week summer 2017
 ### Where
  * [Visegrád, Hungary](https://en.wikipedia.org/wiki/Visegrád)
- * [Affini guest house](https://www.booking.com/hotel/hu/affini-vendeghaz.en-gb.html)
- * [See location on map](https://goo.gl/maps/6C6Wwt35TtH2)
+ * [Affini guest house](https://www.booking.com/hotel/hu/affini-vendeghaz.en-gb.html) ([See map](https://goo.gl/maps/6C6Wwt35TtH2))
  * facilities include pool, sauna, table tennis, basic wifi.
 
 ![Visegrád](http://www.decent.org/images/visegrad.jpg)
