@@ -3,6 +3,13 @@
 [www.decent.org](http://www.decent.org)
 
 ## Hack Week, summer 2017
+
+### Why
+
+As much as we love decentralization, we do appreciate the need to sync up and spend some quality time together.
+
+We're going to spend a week together hacking on projects, learning, creating interesting prototypes, demos, concepts, etc. Let's hang out, get inspired and share some knowledge :)
+
 ### Where
  * [Visegrád, Hungary](https://en.wikipedia.org/wiki/Visegrád)
  * [Affini guest house](https://www.booking.com/hotel/hu/affini-vendeghaz.en-gb.html) ([See map](https://goo.gl/maps/6C6Wwt35TtH2))
@@ -17,7 +24,7 @@
  * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas
  * Interested, pending confirmation: Sean, Aniko, Dani
 
-### What & Why
+### What
 
 #### Projects
 Work on some ideas - to be proposed and selected by participants, see project ideas below.
