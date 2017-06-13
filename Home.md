@@ -2,7 +2,7 @@
 
 [www.decent.org](http://www.decent.org)
 
-## Hackathon week summer 2017
+## Hack Week, summer 2017
 ### Where
  * [Visegrád, Hungary](https://en.wikipedia.org/wiki/Visegrád)
  * [Affini guest house](https://www.booking.com/hotel/hu/affini-vendeghaz.en-gb.html) ([See map](https://goo.gl/maps/6C6Wwt35TtH2))
