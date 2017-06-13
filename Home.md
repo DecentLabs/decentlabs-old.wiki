@@ -5,14 +5,15 @@
 ## Hackathon week summer 2017
 ### Where
 Visegrád, Hungary
-
-TODO: add address, link to the guesthouse and getting there instructions (someone carpool pls! :) 
+ * [Affini guest house](https://www.booking.com/hotel/hu/affini-vendeghaz.en-gb.html)
+ * [See location on map](https://goo.gl/maps/6C6Wwt35TtH2)
+ * facilities include pool, sauna, table tennis, basic wifi.
 
 ![Visegrád](http://www.decent.org/images/visegrad.jpg)
 ### When
 Check in: Sun 9/July/2017
 
-Check out: Sun 16-July-2017 (checkout day)
+Check out: Sun 16/July/2017 (checkout day)
 
 ### Who
 Viktor (+ Gerda), Peter, Petro, Tamas
@@ -53,4 +54,3 @@ TBD: we should aim to have a high-level idea in advance about which projects are
 - [Lupi](hackathon-lupi) aka Numbers Game aka the Million Ether Game aka Singulator
 - Cryptocurrency which can function decentralised way as medium of exchange  a third party
 - Decentralised seal/unseal service
-
