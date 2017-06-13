@@ -5,6 +5,7 @@
 ## Hackathon week summer 2017
 ### Where
 Visegrád, Hungary
+
 TODO: add address, link to the guesthouse and getting there instructions (someone carpool pls! :) 
 
 ![Visegrád](http://www.decent.org/images/visegrad.jpg)
@@ -14,7 +15,7 @@ Check in: Sun 9/July/2017
 Check out: Sun 16-July-2017 (checkout day)
 
 ### Who
-Fraktal, Peter, Petro
+Viktor (+ Gerda), Peter, Petro, Tamas
 
 ... TODO: who else has confirmed?
 
@@ -29,7 +30,7 @@ Not only one idea: we can potentially discover and work on more ideas
 And have fun, peace&love&hapiness&sunshine
 
 ### Costs
-Accommodation: TBC
+Accommodation: 485000 HUF for the entire week for up to 10 people.
 
 Self cover for travel/food/drinks/etc
 
