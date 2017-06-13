@@ -4,23 +4,23 @@
 
 ## Hackathon week summer 2017
 ### Where
-Visegrád, Hungary
+ * [Visegrád, Hungary](https://en.wikipedia.org/wiki/Visegrád)
  * [Affini guest house](https://www.booking.com/hotel/hu/affini-vendeghaz.en-gb.html)
  * [See location on map](https://goo.gl/maps/6C6Wwt35TtH2)
  * facilities include pool, sauna, table tennis, basic wifi.
 
 ![Visegrád](http://www.decent.org/images/visegrad.jpg)
 ### When
-Check in: Sun 9/July/2017
-
-Check out: Sun 16/July/2017 (checkout day)
+ * Check in: Sun 9/July/2017
+ * Check out: Sun 16/July/2017 (checkout day)
 
 ### Who
-Viktor (+ Gerda), Peter, Petro, Tamas
-
-... TODO: who else has confirmed?
+ * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas
+ * Interested, pending confirmation: Sean, Aniko, Dani
 
 ### What & Why
+
+#### Projects
 Work on some ideas - to be proposed and selected by participants, see project ideas below.
 
 Not only coding:
@@ -28,12 +28,16 @@ Brainstorm, research, share, concepts etc.
 
 Not only one idea: we can potentially discover and work on more ideas
 
+#### Sessions, workshops
+
+Share your knowledge! Propose topics you could talk about / teach / workshop / discuss in ~15-60 minutes. It could be about the philosophy of decentralization, a cool way of tying your shoelaces or the depths of cryptographic functions, etc. You don't even have to be an expert, just share something cool you've recently learned.
+
 And have fun, peace&love&hapiness&sunshine
 
 ### Costs
-Accommodation: 485000 HUF for the entire week for up to 10 people.
-
-Self cover for travel/food/drinks/etc
+ * Accommodation: A total of 485000 HUF for the entire week (for up to 10 people)
+ * Food/drinks: TBD, we'll put together some basic shared supplies
+ * Travel: you cover this yourself
 
 ## Project proposals
 Please drop in any other ideas!
