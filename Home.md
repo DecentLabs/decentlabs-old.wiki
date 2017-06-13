@@ -72,8 +72,9 @@ TBD: we should aim to have a high-level idea in advance about which projects are
 - Viktor: Issue a DECENT token on Ethereum
 - Viktor: Simple Ethereum external agent dev tool (like AWS Lambda)
 
-## Session / workshop proposals
+## Session / workshop / discussion proposals
 
+- General: discuss hopes and dreams for DECENT
 - Viktor: Intro to programming Ethereum contracts with Solidity
 - Viktor: Antifragility in practice
 
