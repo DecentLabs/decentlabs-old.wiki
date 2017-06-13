@@ -1,8 +1,44 @@
 ![DECENT](http://www.decent.org/images/logo-voronoi_120x33.png)
 
-# Welcome to the DECENT wiki!
+[www.decent.org](http://www.decent.org)
 
-### Project proposals
+## Hackathon week summer 2017
+### Where
+Visegrád, Hungary
+TODO: add address, link to the guesthouse and getting there instructions (someone carpool pls! :) 
+
+![Visegrád](http://www.decent.org/images/visegrad.jpg)
+### When
+Check in: Sun 9/July/2017
+
+Check out: Sun 16-July-2017 (checkout day)
+
+### Who
+Fraktal, Peter, Petro
+
+... TODO: who else has confirmed?
+
+### What & Why
+Work on some ideas - to be proposed and selected by participants, see project ideas below.
+
+Not only coding:
+Brainstorm, research, share, concepts etc.
+
+Not only one idea: we can potentially discover and work on more ideas
+
+And have fun, peace&love&hapiness&sunshine
+
+### Costs
+Accommodation: TBC
+
+Self cover for travel/food/drinks/etc
+
+## Project proposals
+Please drop in any other ideas!
+
+We are going to schedule a couple of calls in advance for people who are considering to join. So people can  learn more about these proposals before the event. 
+
+TBD: we should aim to have a high-level idea in advance about which projects are we going to work on. So people can decide if they want to join.
 
 - [Decred mining rig](DecredMiningRig)
 - [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
@@ -13,7 +49,7 @@
 - Bitcoin wallet user testing
 - A decentralised escrow service (eg. for ebay type transactions, domain sales)
 - Any simple game with snowball effect
-- [Lupi](https://github.com/DecentLabs/ethereum-lupi) aka Numbersgame aka the Million Ether Game aka Singulator
+- [Lupi](hackathon-lupi) aka Numbers Game aka the Million Ether Game aka Singulator
 - Cryptocurrency which can function decentralised way as medium of exchange  a third party
 - Decentralised seal/unseal service
 
