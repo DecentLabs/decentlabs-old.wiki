@@ -11,9 +11,9 @@
 - The cryptocurrency wallet my dad would use
 - Decred stakepool service
 - Bitcoin wallet user testing
-- Escrow (eg. domain sales) service via blockchain
+- A decentralised escrow service (eg. for ebay type transactions, domain sales)
 - Any simple game with snowball effect
-- Numbergame
-- Cryptocurrency which can function as medium of exchange without a third party
-- Microservice which can resolve challenges with secrets which we are facing with [NumberGame](https://github.com/szerintedmi/numbergame)
+- [Lupi](https://github.com/DecentLabs/ethereum-lupi) aka Numbersgame aka the Million Ether Game aka Singulator
+- Cryptocurrency which can function decentralised way as medium of exchange  a third party
+- Decentralised seal/unseal service
 
