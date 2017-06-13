@@ -63,8 +63,9 @@ TBD: we should aim to have a high-level idea in advance about which projects are
 - Bitcoin wallet user testing
 - A decentralised escrow service (eg. for ebay type transactions, domain sales)
 - Any simple game with snowball effect
-- [Lupi](hackathon-lupi) aka Numbers Game aka the Million Ether Game aka Singulator
-- Cryptocurrency which can function decentralised way as medium of exchange  a third party
+- [Lupi aka Numbers Game aka the Million Ether Game aka Singulator](hackathon-lupi) 
+- Cryptocurrency which can function in a decentralised way as medium of exchange w/o a third party
+- Loan in a crypto token
 - Decentralised seal/unseal service
 - Viktor: Decentralized secret splitting
 - Viktor: Design generative logo for DECENT
