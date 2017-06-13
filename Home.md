@@ -78,4 +78,5 @@ TBD: we should aim to have a high-level idea in advance about which projects are
 - General: discuss hopes and dreams for DECENT
 - Viktor: Intro to programming Ethereum contracts with Solidity
 - Viktor: Antifragility in practice
-
+- Shill sessions – introduce your favorite altcoin
+  - Peter: Decred
