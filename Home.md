@@ -72,6 +72,7 @@ TBD: we should aim to have a high-level idea in advance about which projects are
 - Viktor: OfflineNet stand-alone hotspot server
 - Viktor: Issue a DECENT token on Ethereum
 - Viktor: Simple Ethereum external agent dev tool (like AWS Lambda)
+- Viktor: [probabilistic micropayments](http://fermatslibrary.com/s/electronic-lottery-tickets-as-micropayments#email-newsletter) on top of blockchain
 
 ## Session / workshop / discussion proposals
 
