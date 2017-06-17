@@ -54,16 +54,16 @@ We are going to schedule a couple of calls in advance where you can present the 
 
 ### Cryptocurrency projects
 
-- [Decred mining rig](DecredMiningRig)
-- [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
-- [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
-- [Blockchain Inc (Incorporation on the blockchain)](BlockchainIncorporation)
-- The cryptocurrency wallet my dad would use
-- Decred stakepool service
-- Bitcoin wallet user testing
-- A decentralised escrow service (eg. for ebay type transactions, domain sales)
-- Any simple game with snowball effect
-- [Lupi aka Numbers Game aka the Million Ether Game aka Singulator](hackathon-lupi) 
+- Peter: [Decred mining rig](DecredMiningRig)
+- Peter: [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
+- Peter: [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
+- Peter: [Blockchain Inc (Incorporation on the blockchain)](BlockchainIncorporation)
+- Peter: The cryptocurrency wallet my dad would use
+- Peter: Decred stakepool service
+- Petro: Bitcoin wallet user testing
+- Petro: A decentralised escrow service (eg. for ebay type transactions, domain sales)
+- Petro: Any simple game with snowball effect
+- Petro: [Lupi aka Numbers Game aka the Million Ether Game aka Singulator](hackathon-lupi) 
 - Cryptocurrency which can function in a decentralised way as medium of exchange w/o a third party
 - Loan in a crypto token
 - Decentralised seal/unseal service
