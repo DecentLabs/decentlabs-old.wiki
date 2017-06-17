@@ -48,7 +48,7 @@ And have fun, peace&love&hapiness&sunshine
 Default is to split shared costs evenly, but we're considering providing some sponsorship / subsidy.
 
 ## Project proposals
-Please add your ideas below as one-liners, with your name. 
+Please add your ideas below as one-liners, with your name. The scope should be small enough to make meaningful progress with in a week (i.e. a prototype, demo, proof of concept, at least some slides). The objective is to present these results at the end of the Hack Week. 
 
 We are going to schedule a couple of calls in advance where you can present the ideas briefly (one minute each), so you can inspire others to collaborate on them. 
 
