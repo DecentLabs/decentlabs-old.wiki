@@ -13,7 +13,7 @@ We're going to spend a week together hacking on projects, learning, creating int
 ### Where
  * [Visegrád, Hungary](https://en.wikipedia.org/wiki/Visegrád)
  * [Affini guest house](https://www.booking.com/hotel/hu/affini-vendeghaz.en-gb.html) ([See map](https://goo.gl/maps/6C6Wwt35TtH2))
- * facilities include pool, sauna, table tennis, basic wifi.
+ * facilities include swimming pool, sauna, table tennis, basic wifi.
 
 ![Visegrád](http://www.decent.org/images/visegrad.jpg)
 ### When
@@ -48,11 +48,11 @@ And have fun, peace&love&hapiness&sunshine
 Default is to split shared costs evenly, but we're considering providing some sponsorship / subsidy.
 
 ## Project proposals
-Please drop in any other ideas!
+Please add your ideas below as one-liners, with your name. 
 
-We are going to schedule a couple of calls in advance for people who are considering to join. So people can  learn more about these proposals before the event. 
+We are going to schedule a couple of calls in advance where you can present the ideas briefly (one minute each), so you can inspire others to collaborate on them. 
 
-TBD: we should aim to have a high-level idea in advance about which projects are we going to work on. So people can decide if they want to join.
+### Cryptocurrency projects
 
 - [Decred mining rig](DecredMiningRig)
 - [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
@@ -68,11 +68,14 @@ TBD: we should aim to have a high-level idea in advance about which projects are
 - Loan in a crypto token
 - Decentralised seal/unseal service
 - Viktor: Decentralized secret splitting
-- Viktor: Design generative logo for DECENT
-- Viktor: OfflineNet stand-alone hotspot server
 - Viktor: Issue a DECENT token on Ethereum
 - Viktor: Simple Ethereum external agent dev tool (like AWS Lambda)
 - Viktor: [probabilistic micropayments](http://fermatslibrary.com/s/electronic-lottery-tickets-as-micropayments#email-newsletter) on top of blockchain
+
+### Other projects
+
+- Viktor: Design generative logo for DECENT
+- Viktor: OfflineNet stand-alone hotspot server ("your local internet")
 
 ## Session / workshop / discussion proposals
 
