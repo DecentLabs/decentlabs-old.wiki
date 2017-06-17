@@ -21,8 +21,8 @@ We're going to spend a week together hacking on projects, learning, creating int
  * Check out: Sun 16/July/2017 (checkout day)
 
 ### Who
- * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas
- * Interested, pending confirmation: Sean, Aniko, Dani, Charlie
+ * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas, Dani
+ * Interested, pending confirmation: Sean, Aniko, Charlie
 
 ### What
 
