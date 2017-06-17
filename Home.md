@@ -45,7 +45,7 @@ And have fun, peace&love&hapiness&sunshine
  * Food/drinks: TBD, we'll put together some basic shared supplies
  * Travel: you cover this yourself
 
-Default is to split shared costs evenly, but we're considering providing some sponsorship / subsidy.
+Default is to split shared costs evenly, but we're happy to consider sponsorship. Let us know!
 
 ## Project proposals
 Please add your ideas below as one-liners, with your name.
