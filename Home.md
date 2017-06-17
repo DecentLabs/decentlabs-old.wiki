@@ -82,5 +82,6 @@ We are going to schedule a couple of calls in advance where you can present the 
 - General: discuss hopes and dreams for DECENT
 - Viktor: Intro to programming Ethereum contracts with Solidity
 - Viktor: Antifragility in practice
+- Viktor: using a [Trezor](https://trezor.io) hardware wallet
 - Shill sessions – introduce your favorite altcoin
   - Peter: Decred
