@@ -22,7 +22,7 @@ We're going to spend a week together hacking on projects, learning, creating int
 
 ### Who
  * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas, Dani, Aniko
- * Interested, pending confirmation: Sean, Charlie
+ * Interested, pending confirmation: Sean, Charlie, Greg
 
 [See here for short bios / introductions](https://docs.google.com/document/d/1P4Ihn9yVUTnLQzmcRBA9m2RkVjuctqSzL70oFbjUcnk/edit?usp=sharing)
 
