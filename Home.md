@@ -77,7 +77,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 ### Other projects
 
 - Viktor: Design generative logo for DECENT
-- Viktor: [OfflineNet](https://docs.google.com/document/d/1I6Qom_ykRJynYInP_VRjKE5FjnIpc1EOwcan7dQxhRA/edit?usp=sharing) stand-alone hotspot server ("your local internet"). consider applying to the [Mozille Wireless challenge](https://wirelesschallenge.mozilla.org/)
+- Viktor: [OfflineNet](https://docs.google.com/document/d/1I6Qom_ykRJynYInP_VRjKE5FjnIpc1EOwcan7dQxhRA/edit?usp=sharing) stand-alone hotspot server ("your local internet"). consider applying to the [Mozilla Wireless challenge](https://wirelesschallenge.mozilla.org/)
 
 ## Session / workshop / discussion proposals
 
