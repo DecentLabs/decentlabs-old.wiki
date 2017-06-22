@@ -66,9 +66,9 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Petro: A decentralised escrow service (eg. for ebay type transactions, domain sales)
 - Petro: Any simple game with snowball effect
 - Petro: [Lupi aka Numbers Game aka the Million Ether Game aka Singulator](hackathon-lupi) 
-- Cryptocurrency which can function in a decentralised way as medium of exchange w/o a third party
-- Loan in a crypto token
-- Decentralised seal/unseal service
+- Charlie: [Dual Cryptocurrency System](Dual-Cryptocurrency-System) decentralised cryptocurrency as medium of exchange
+- Petro: Loan in a crypto token
+- Petro: Decentralised seal/unseal service
 - Viktor: Decentralized secret splitting
 - Viktor: Issue a DECENT token on Ethereum
 - Viktor: Simple Ethereum external agent dev tool (like AWS Lambda)
