@@ -79,7 +79,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 
 - Viktor: Design generative logo for DECENT
 - Viktor: [OfflineNet](https://docs.google.com/document/d/1I6Qom_ykRJynYInP_VRjKE5FjnIpc1EOwcan7dQxhRA/edit?usp=sharing) stand-alone hotspot server ("your local internet"). consider applying to the [Mozilla Wireless challenge](https://wirelesschallenge.mozilla.org/)
-- Viktor: try Lora for long-rage radio communications (I've ordered some [Raspberry Pi Lora modules](http://wiki.dragino.com/index.php?title=Lora/GPS_HAT))
+- Viktor: try [LoRa](https://www.lora-alliance.org/What-Is-LoRaWAN/LoRaWAN) for long-range radio communications (I've ordered some [Raspberry Pi LoRa modules](http://wiki.dragino.com/index.php?title=Lora/GPS_HAT))
 
 ## Session / workshop / discussion proposals
 
