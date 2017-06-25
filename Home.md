@@ -21,8 +21,8 @@ We're going to spend a week together hacking on projects, learning, creating int
  * Check out: Sun 16/July/2017 (checkout day)
 
 ### Who
- * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas, Dani, Aniko
- * Interested, pending confirmation: Sean, Charlie, Greg
+ * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas, Dani, Aniko, Sean, Greg
+ * Interested, pending confirmation: Charlie
 
 [See here for short bios / introductions](https://docs.google.com/document/d/1P4Ihn9yVUTnLQzmcRBA9m2RkVjuctqSzL70oFbjUcnk/edit?usp=sharing)
 
@@ -79,6 +79,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 
 - Viktor: Design generative logo for DECENT
 - Viktor: [OfflineNet](https://docs.google.com/document/d/1I6Qom_ykRJynYInP_VRjKE5FjnIpc1EOwcan7dQxhRA/edit?usp=sharing) stand-alone hotspot server ("your local internet"). consider applying to the [Mozilla Wireless challenge](https://wirelesschallenge.mozilla.org/)
+- Viktor: try Lora for long-rage radio communications (I've ordered some [Raspberry Pi Lora modules](http://wiki.dragino.com/index.php?title=Lora/GPS_HAT))
 
 ## Session / workshop / discussion proposals
 
