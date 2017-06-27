@@ -59,7 +59,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Peter: [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
 - Peter: [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
 - Peter: [Blockchain Inc (Incorporation on the blockchain)](BlockchainIncorporation)
-- Peter: The cryptocurrency wallet my dad would use
+- Peter: A user friendly, modern, [LN](https://lightning.network/)-enabled cryptocurrency wallet
 - Petro: Bitcoin wallet user testing
 - Petro: A decentralised escrow service (eg. for ebay type transactions, domain sales)
 - Petro: Any simple game with snowball effect
