@@ -89,6 +89,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Viktor: using a [Trezor](https://trezor.io) hardware wallet
 - @droka: What is Liquid Democracy and how to introduce it in practice
 - @droka: Fermat/ Internet of people, Goals and Architecture
+- Peter: [Lightning Network](https://lightning.network)
 - Shill sessions – introduce your favorite altcoin
   - Decred
   - Dash? [request]
