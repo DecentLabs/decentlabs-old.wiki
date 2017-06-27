@@ -87,10 +87,11 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Viktor: using a [Trezor](https://trezor.io) hardware wallet
 - @droka: What is Liquid Democracy and how to introduce it in practice
 - @droka: Fermat/ Internet of people, Goals and Architecture
-- Peter: [Lightning Network](https://lightning.network)
+- Peter: Introduction to the [Lightning Network](https://lightning.network) 
+- Peter: The Great Bitcoin scaling debate – cutting through the BS
+- Peter: The global war on cash
 - Shill sessions – introduce your favorite altcoin
   - Decred
-  - Dash? [request]
 
 ## Requests
 
@@ -98,3 +99,4 @@ Would you like to attend a knowledge sharing session or a workshop about a parti
 
 - Universal Basic Income & blockchain
 - [Cicada](http://iamcicada.com/)
+- Introduction on Dash
