@@ -56,12 +56,10 @@ We are going to schedule a couple of calls in advance where you can present the 
 
 ### Cryptocurrency projects
 
-- Peter: [Decred mining rig](DecredMiningRig)
 - Peter: [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
 - Peter: [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
 - Peter: [Blockchain Inc (Incorporation on the blockchain)](BlockchainIncorporation)
 - Peter: The cryptocurrency wallet my dad would use
-- Peter: Decred stakepool service
 - Petro: Bitcoin wallet user testing
 - Petro: A decentralised escrow service (eg. for ebay type transactions, domain sales)
 - Petro: Any simple game with snowball effect
@@ -93,3 +91,10 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Shill sessions – introduce your favorite altcoin
   - Decred
   - Dash? [request]
+
+## Requests
+
+Would you like to attend a knowledge sharing session or a workshop about a particular topic?  Add them here.
+
+- Universal Basic Income & blockchain
+- [Cicada](http://iamcicada.com/)
