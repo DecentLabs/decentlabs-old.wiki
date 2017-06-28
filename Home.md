@@ -86,6 +86,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 ## Session / workshop / discussion proposals
 
 - General: discuss hopes and dreams for DECENT
+- Viktor: intro to basic cryptocurrency concepts (blockchain, proof-of-work, Merkle trees)
 - Viktor: Intro to programming Ethereum contracts with Solidity
 - Viktor: Antifragility in practice
 - Viktor: using a [Trezor](https://trezor.io) hardware wallet
