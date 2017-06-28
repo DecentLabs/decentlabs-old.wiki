@@ -17,8 +17,8 @@ We're going to spend a week together hacking on projects, learning, creating int
 
 ![Visegrád](http://www.decent.org/images/visegrad.jpg)
 ### When
- * Check in: Sun 9/July/2017
- * Check out: Sun 16/July/2017 (checkout day)
+ * Check in: Sun 9/July/2017 (check-in late afternoon)
+ * Check out: Sun 16/July/2017 (check-out in morning)
 
 ### Who
  * Confirmed: Viktor (+ Gerda), Peter, Petro, Tamas, Dani, Aniko, Sean, Greg
@@ -79,12 +79,15 @@ We are going to schedule a couple of calls in advance where you can present the 
 
 ### Other projects
 
+- Viktor: short mood-video from the Hack Week
 - Viktor: define a teaching curriculum for decentralization
 - Viktor: Design generative logo for DECENT
 - Viktor: [OfflineNet](https://docs.google.com/document/d/1I6Qom_ykRJynYInP_VRjKE5FjnIpc1EOwcan7dQxhRA/edit?usp=sharing) stand-alone hotspot server ("your local internet"). consider applying to the [Mozilla Wireless challenge](https://wirelesschallenge.mozilla.org/)
 - Viktor: try [LoRa](https://www.lora-alliance.org/What-Is-LoRaWAN/LoRaWAN) for long-range radio communications (I've ordered some [Raspberry Pi LoRa modules](http://wiki.dragino.com/index.php?title=Lora/GPS_HAT))
 
 ## Session / workshop / discussion proposals
+
+What could you give a short talk about?
 
 - General: discuss hopes and dreams for DECENT
 - Viktor: intro to basic cryptocurrency concepts (blockchain, proof-of-work, Merkle trees)
