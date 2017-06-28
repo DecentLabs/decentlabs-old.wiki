@@ -105,6 +105,5 @@ Would you like to attend a knowledge sharing session or a workshop about a parti
 
 - Universal Basic Income & blockchain
 - [Cicada](http://iamcicada.com/)
-- Introduction on Dash
 - Aniko: experiences with [holacracy](https://en.wikipedia.org/wiki/Holacracy)
 
