@@ -66,6 +66,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Petro: [Lupi aka Numbers Game aka the Million Ether Game aka Singulator](hackathon-lupi) 
 - Charlie: [Dual Cryptocurrency System](Dual-Cryptocurrency-System) decentralised cryptocurrency as medium of exchange
 - Petro: Loan in a crypto token
+- Petro: Mediation platform for smart contracts
 - Petro: Decentralised seal/unseal service
 - Viktor: Decentralized secret splitting
 - Viktor: Issue a DECENT token on Ethereum
