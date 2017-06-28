@@ -69,6 +69,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Petro: Decentralised seal/unseal service
 - Viktor: Decentralized secret splitting
 - Viktor: Issue a DECENT token on Ethereum
+- Viktor: Create simple tool for generating a new ICO scam (pitch, website, contracts) 
 - Viktor: Simple Ethereum external agent dev tool (like AWS Lambda)
 - Viktor: [probabilistic micropayments](http://fermatslibrary.com/s/electronic-lottery-tickets-as-micropayments#email-newsletter) on top of blockchain
 - Viktor: Chaos Coin, collect massive funds for stress testing networks, exchanges, etc.
