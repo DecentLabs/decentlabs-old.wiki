@@ -98,6 +98,12 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Peter: The global war on cash
 - Shill sessions – introduce your favorite altcoin
   - Decred
+- @zelig: cicada 
+- @zelig: ethereum bármi a kezdetektől, személyes történeti, a magyar szál, mérföldkővek, a presale, a dao hack, foundation és belső ügyek, crypto anarchia, decentralizáció
+- @zelig: ethereum tech, kliensek, a golang kód kívül belül, solidity, ewasm a swarm project, web 1,2,3, az új decentralizált internet, alap infrastrukturális szolgálatások decentralizálása, the next big thing: p2p 
+tech és blockchain, dapp utópia
+- @zelig: peer to peer fizető rendszerek , skálázhato biztonságos és anonim? swap, swear and swindle games, decentralised micro service economies 
+- @zelig: jaak, decentralizált okos tartalom platform
 
 ## Requests
 
