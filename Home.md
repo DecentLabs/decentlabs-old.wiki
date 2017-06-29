@@ -68,6 +68,7 @@ We are going to schedule a couple of calls in advance where you can present the 
 - Petro: Loan in a crypto token
 - Petro: Mediation platform for smart contracts
 - Petro: Decentralised seal/unseal service
+- Petro: Personal Unique Identity on blockchain
 - Viktor: Decentralized secret splitting
 - Viktor: Issue a DECENT token on Ethereum
 - Viktor: Create simple tool for generating a new ICO scam (pitch, website, contracts) 
