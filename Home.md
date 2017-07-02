@@ -109,6 +109,7 @@ tech és blockchain, dapp utópia
 - @zelig: peer to peer fizető rendszerek , skálázhato biztonságos és anonim? swap, swear and swindle games, decentralised micro service economies 
 - @zelig: jaak, decentralizált okos tartalom platform
 - @gregzl: blockchain, uses, competition, market organization. (topic more focused and eventually split later on)
+- Viktor: discuss distributed org structures. What's the ultimate "cockroach" corporation?
 
 ## Requests
 
