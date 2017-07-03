@@ -50,41 +50,10 @@ And have fun, peace&love&hapiness&sunshine
 Default is to split shared costs evenly, but we're happy to consider sponsorship. Let us know!
 
 ## Project proposals
-Please add your ideas below as one-liners, with your name.
+
+[Editable spreadsheet - please add your ideas below as one-liners, with your name.](https://docs.google.com/spreadsheets/d/1b3RzYeHv09LIOASwKSrKMoAVyKzm9CT3-bwVKcebn2U/edit#gid=327536678)
 
 We are going to schedule a couple of calls in advance where you can present the ideas briefly (one minute each), so you can inspire others to collaborate on them. 
-
-### Cryptocurrency projects
-
-- Peter: [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
-- Peter: [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
-- Peter: [Blockchain Inc (Incorporation on the blockchain)](BlockchainIncorporation)
-- Peter: A user friendly, modern, [LN](https://lightning.network/)-enabled cryptocurrency wallet
-- Petro: Bitcoin wallet user testing
-- Petro: A decentralised escrow service (eg. for ebay type transactions, domain sales)
-- Petro: Any simple game with snowball effect
-- Petro: [Lupi aka Numbers Game aka the Million Ether Game aka Singulator](hackathon-lupi) 
-- Charlie: [Dual Cryptocurrency System](Dual-Cryptocurrency-System) decentralised cryptocurrency as medium of exchange
-- Petro: Loan in a crypto token
-- Petro: Mediation platform for smart contracts
-- Petro: Decentralised seal/unseal service
-- Petro: Personal Unique Identity on blockchain
-- Viktor: Decentralized secret splitting
-- Viktor: Issue a DECENT token on Ethereum
-- Viktor: Create simple tool for generating a new ICO scam (pitch, website, contracts) 
-- Viktor: Simple Ethereum external agent dev tool (like AWS Lambda)
-- Viktor: [probabilistic micropayments](http://fermatslibrary.com/s/electronic-lottery-tickets-as-micropayments#email-newsletter) on top of blockchain
-- Viktor: Chaos Coin, collect massive funds for stress testing networks, exchanges, etc.
-- Viktor: Model affiliate networks / MLM on blockchain
-- Aniko: convince a local business to accept Bitcoins
-
-### Other projects
-
-- Viktor: short mood-video from the Hack Week
-- Viktor: define a teaching curriculum for decentralization
-- Viktor: Design generative logo for DECENT
-- Viktor: [OfflineNet](https://docs.google.com/document/d/1I6Qom_ykRJynYInP_VRjKE5FjnIpc1EOwcan7dQxhRA/edit?usp=sharing) stand-alone hotspot server ("your local internet"). consider applying to the [Mozilla Wireless challenge](https://wirelesschallenge.mozilla.org/)
-- Viktor: try [LoRa](https://www.lora-alliance.org/What-Is-LoRaWAN/LoRaWAN) for long-range radio communications (I've ordered some [Raspberry Pi LoRa modules](http://wiki.dragino.com/index.php?title=Lora/GPS_HAT))
 
 ## Session / workshop / discussion proposals
 
