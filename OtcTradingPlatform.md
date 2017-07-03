@@ -16,6 +16,7 @@ Leverage these key mechanisms/technologies:
 
 - [Blockchain identity](https://github.com/peacekeeper/blockchain-identity) - anonymous authentication and proof of funds
 - [Lightning Network](http://lightning.network/) for atomic cross-chain swaps
+- A smart contract platform
 - Use external exchanges for price feeds
 
 ### Links
