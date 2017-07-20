@@ -1,10 +1,9 @@
-## Project proposals
 
 This is the proposal/idea repository for longer term projects.  
 
 NB - these are not the projects related to the Hack Week, see those [here](https://docs.google.com/spreadsheets/d/1b3RzYeHv09LIOASwKSrKMoAVyKzm9CT3-bwVKcebn2U/edit#gid=327536678)
 
-### Cryptocurrency projects
+## Cryptocurrency projects
 
 - Peter: [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
 - Peter: [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
@@ -24,7 +23,7 @@ NB - these are not the projects related to the Hack Week, see those [here](https
 - Viktor: [probabilistic micropayments](http://fermatslibrary.com/s/electronic-lottery-tickets-as-micropayments#email-newsletter) on top of blockchain
 - Viktor: Chaos Coin, collect massive funds for stress testing networks, exchanges, etc.
 
-### Other projects
+## Other projects
 
 - Viktor: define a teaching curriculum for decentralization
 - Viktor: Design generative logo for DECENT
