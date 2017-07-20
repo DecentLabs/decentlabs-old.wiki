@@ -13,6 +13,7 @@ techies with general programming knowledge, wishing to learn the core ideas of c
 ### Intro to cryptography
 * Public key crypto basics
 * Hash functions
+* Cryptographic proofs
 
 ### Blockchain basics
 * Proof of work mining
