@@ -5,7 +5,7 @@ NB - these are not the projects related to the Hack Week, see those [here](https
 
 ## Cryptocurrency projects
 
-- Peter: [Cryptocurrency payment terminal](CryptocurrencyPaymentTerminal)
+- Peter: [Cryptocurrency payment terminal](Cryptocurrency-payment-terminal-project)
 - Peter: [Raspberry Pi hw altcoin wallet](RpiHardwareWallet)
 - Peter: [Blockchain Inc (Incorporation on the blockchain)](BlockchainIncorporation)
 - Peter: A user friendly, modern, [LN](https://lightning.network/)-enabled cryptocurrency wallet
