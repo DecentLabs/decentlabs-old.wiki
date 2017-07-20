@@ -5,6 +5,8 @@ techies with general programming knowledge, wishing to learn the core ideas of c
 ## Economics Track
 
 * Basic concepts and functions of money
+  * Store of value, medium of exchange, unit of accounting
+  * Fungibility
 
 ## Technology Track
 
@@ -13,17 +15,21 @@ techies with general programming knowledge, wishing to learn the core ideas of c
 * Hash functions
 
 ### Blockchain basics
-* Proof of work from hashing
+* Proof of work mining
 * Basic blockchain structure
   * interactive visualization 
   * see https://anders.com/blockchain/
   * https://youtu.be/_160oMzblY8
   * Merkle trees
+* Basic concepts
+  * Fungibility and privacy
+  * Hard forks and soft forks
 
 ### How Bitcoin works
 * Proof of work mining
 * [Design choices](https://bitcoinmagazine.com/articles/satoshis-genius-unexpected-ways-in-which-bitcoin-dodged-some-cryptographic-bullet-1382996984/)
 * Payment scripts
+* Ecosystem - users, miners, exchanges
 
 ### Intro to Ethereum programming
 
@@ -96,3 +102,16 @@ A video that does a good job at giving a high-level overview the bitcoin system 
 The author has a more complete blockchain tech course available, but it’s behind a paywall.
 
 Crowdsourced ether reading list: https://github.com/Scanate/EthList
+
+## Other major altcoins
+* Litecoin
+* Monero
+  * Use cases
+  * Intro to zero knowledge proofs
+* Dash
+  * Centralized masternode structure
+* Decred
+  * PoW/Proof of stake system, governance
+* STEEM
+* StorJ/SIA
+  * 'resource bond' concept
