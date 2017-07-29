@@ -25,7 +25,12 @@ NB - these are not the projects related to the Hack Week, see those [here](https
 
 ## Other projects
 
-- Viktor: [Cryptocurrency teaching curriculum](Cryptocurrency-Curriculum)
 - Viktor: Design generative logo for DECENT
 - Viktor: [OfflineNet](https://docs.google.com/document/d/1I6Qom_ykRJynYInP_VRjKE5FjnIpc1EOwcan7dQxhRA/edit?usp=sharing) stand-alone hotspot server ("your local internet"). consider applying to the [Mozilla Wireless challenge](https://wirelesschallenge.mozilla.org/)
 - [TREZOR wallet user testing](TREZOR-wallet-user-testing)
+
+## Events, outreach, education track
+
+- Viktor: [Cryptocurrency teaching curriculum](Cryptocurrency-Curriculum)
+- Peter: Regular crypto community events
+- Peter: IRL trading pit (in-person currency trading at events); concept & supporting software
