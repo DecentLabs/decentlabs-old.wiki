@@ -1,8 +1,6 @@
 
 This is the proposal/idea repository for longer term projects.  
 
-NB - these are not the projects related to the Hack Week, see those [here](https://docs.google.com/spreadsheets/d/1b3RzYeHv09LIOASwKSrKMoAVyKzm9CT3-bwVKcebn2U/edit#gid=327536678)
-
 ## Cryptocurrency projects
 
 - Peter: [Cryptocurrency payment terminal](Cryptocurrency-payment-terminal-project)
